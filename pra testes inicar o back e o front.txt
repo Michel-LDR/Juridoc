@@ -1,0 +1,15 @@
+pra testes inicar o back e o front 
+
+npm run dev
+
+cd /c/Projetos/juridoc/backend
+porta:http://localhost:3000
+cd /c/Projetos/juridoc/frontend
+porta; http://localhost:5173
+
+Prefixo     Tipo            Exemplo
+$Valor      monetário       {{$valor}}
+~Data                       {{~data}}
+§Lei                        {{§lei}}
+!Número de processo         {{!processo}}  
+%Percentual                 {{%juros}}
